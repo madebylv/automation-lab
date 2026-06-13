@@ -1,2 +1,17 @@
-# automation-lab
-Collection of automation experiments, studies and proof-of-concepts using C# and Python.
+# Automation Lab
+
+Collection of studies and experiments related to automation development.
+
+## Topics
+
+- Excel automation
+- PDF processing
+- APIs
+- File processing
+- Web automation
+
+## Main Language
+
+C#
+
+Python is used occasionally when appropriate.
